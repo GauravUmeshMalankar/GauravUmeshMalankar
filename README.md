@@ -31,6 +31,7 @@ Here are some ideas to get you started:
 ---
 
 ## 📂 **Projects**
+- 🛒 [Ecommerce Web Application](https://djangoecommercewebapp.onrender.com/) — *Full-stack Django store with user authentication, product catalog, cart, checkout and order tracking.*
 - 🏘️ [Housing Society Management System](https://github.com/GauravUmeshMalankar/HousingSocietyManagement) — *Full-stack web app for housing society administration and data management.*
 
 ---
@@ -79,8 +80,8 @@ Here are some ideas to get you started:
 ---
 
 ## 📊 **GitHub Stats**
-![Gaurav's GitHub stats](https://github-readme-stats.vercel.app/api?username=GauravUmeshMalankar&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GauravUmeshMalankar&layout=compact&theme=tokyonight)
+![Gaurav's GitHub stats](https://github-stats-extended.vercel.app/api?username=GauravUmeshMalankar&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=GauravUmeshMalankar&layout=compact&theme=tokyonight)
 
 ---
 ✨ *“Code with purpose, learn with passion, and build with creativity!”*  
